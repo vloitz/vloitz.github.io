@@ -1,4 +1,4 @@
-const CACHE_NAME = 'vloitz-app-v95.1';
+const CACHE_NAME = 'vloitz-app-v95.2';
 
 // ==============================================================================
 // 🚨 INTERRUPTOR DE EMERGENCIA (SISTEMA DE RESCATE COORDINADO)
